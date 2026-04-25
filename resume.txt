@@ -1,0 +1,58 @@
+HỒ THỊ BÈNG
+Fullstack Developer Intern
+Phước Mỹ, Sơn Trà, Đà Nẵng | 0905 8471 41 | beng.ho27@student.passerellesnumeriques.org
+LinkedIn: https://www.linkedin.com/in/ht-beng-0a-13260a336a
+
+PROFESSIONAL SUMMARY
+Second-year Information Technology student at Passerelles Numériques Vietnam (PNV), currently pursuing a Diploma in Software Engineering at Da Nang College. Passionate about Fullstack Web Development, with practical experience in PHP (Laravel), MySQL, JavaScript, HTML, and CSS. Seeking internship opportunities to apply my skills and continue growing in a professional development environment.
+
+EDUCATION
+Passerelles Numériques Vietnam (PNV) - Da Nang College
+Diploma in Software Engineering
+2024 - 2027
+
+TECHNICAL SKILLS
+- PHP (Laravel Framework)
+- MySQL (basic queries, CRUD operations)
+- JavaScript (basic)
+- HTML5
+- CSS3
+- Git / GitHub
+- MVC architecture
+
+SOFT SKILLS
+- Self-study
+- Time Management
+- Problem Solving
+- Communication
+- Teamwork
+
+WORK EXPERIENCE
+Fashion Store Website | Jan - Feb 2025
+- Designed website UI/UX and built responsive store interface with HTML, CSS, and Bootstrap.
+- Implemented reusable components including header, footer, sidebar, and product cards.
+- Developed basic database scripts and integrated dynamic content with MySQL.
+- Performed manual testing and identified issues during development.
+
+Library Management System | Feb - Mar 2025
+- Designed the UI/UX using Figma to improve usability and layout structure.
+- Contributed to feature development and supported team members during implementation.
+- Developed book management features including CRUD, pagination, borrowing list, and renewal.
+
+LEESIN E-commerce Website | Sep - Oct 2025
+- Designed and built responsive UI/UX using Figma and modern HTML/CSS.
+- Implemented core interactions in JavaScript, including login/registration and shopping cart.
+- Collaborated effectively with the team to successfully deliver project milestones.
+
+LANGUAGES
+- Vietnamese: Native
+- English: Intermediate
+
+CERTIFICATES
+- Google AI Essentials
+  https://www.coursera.org/account/accomplishments/verify/XH3PV8VGH5EV
+
+PROJECT LINKS
+- Library Management System: https://github.com/Beng-19/Library-management-system
+- Fashion Store Website: https://github.com/Beng-19/fashion-store-website
+- LEESIN E-commerce Website: https://github.com/Beng-19/LEESIN-E-commerce_Website

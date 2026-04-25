@@ -1,0 +1,12 @@
+Dear Hiring Team,
+
+My name is HỒ THỊ BÈNG, a second-year Information Technology student at Passerelles Numériques Vietnam. I am applying for an internship because I want to deepen my Fullstack Web Development skills and contribute to practical projects that solve real problems.
+
+I have hands-on experience using PHP with Laravel, MySQL, JavaScript, HTML, and CSS. In my projects, I built a Library Management System with CRUD and book borrowing features, a Fashion Store Website with responsive UI, and the LEESIN E-commerce Website with login and shopping cart interactions. These experiences show that I can work well in a team and deliver functional web applications.
+
+I am eager to learn from your team, bring energy to the development process, and continue improving my technical skills. I hope to contribute to your company by supporting quality web products and learning quickly in a real-world setting.
+
+Thank you for considering my application.
+
+Sincerely,
+HỒ THỊ BÈNG

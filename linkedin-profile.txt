@@ -1,0 +1,14 @@
+Headline: Fullstack Developer Intern | PHP & Laravel | Web Application Builder
+
+About
+I am HỒ THỊ BÈNG, a second-year Information Technology student at Passerelles Numériques Vietnam (PNV), studying Software Engineering at Da Nang College. I build practical web applications using PHP, Laravel, MySQL, JavaScript, HTML, and CSS. My recent projects include a Library Management System, a responsive Fashion Store Website, and the LEESIN E-commerce Website.
+
+I enjoy solving problems through well-structured code and delivering interfaces that are both usable and professional. I am looking for internship opportunities where I can grow as a Fullstack Developer and contribute to meaningful web projects.
+
+Projects
+- Library Management System: PHP, Laravel, MySQL, CRUD, authentication
+- Fashion Store Website: HTML, CSS, JavaScript, responsive design
+- LEESIN E-commerce Website: login/registration, shopping cart, team collaboration
+
+Certification
+- Google AI Essentials: Verified certificate available on Coursera
